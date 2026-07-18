@@ -1,0 +1,16 @@
+{
+  "name": "priorpilot",
+  "version": "1.0.0",
+  "description": "PriorPilot — prior-authorization workspace for small medical practices.",
+  "main": "api/index.js",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
